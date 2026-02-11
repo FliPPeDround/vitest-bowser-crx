@@ -7,6 +7,6 @@ test('renders name', () => {
   document.body.appendChild(parent)
 
 
-  const element = getByText(parent, 'Hello Vitest!')
+  const element = getByText(parent, 'crxjs')
   expect(element).toBeInTheDocument()
 })

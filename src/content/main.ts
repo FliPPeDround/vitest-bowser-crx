@@ -7,5 +7,4 @@ function changeAppContent() {
   }
 }
 
-
 changeAppContent()
